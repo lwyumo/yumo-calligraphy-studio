@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>予墨書法工作室</title>
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;600;900&display=swap" rel="stylesheet">
+<style>
+:root{--red:#8c2a22;--ink:#1c1a18;--paper:#f6f1e9;--line:#d9cdbb;--card:#fbf8f2}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Noto Serif TC',serif;background:var(--paper);color:var(--ink);line-height:1.9}
+img{display:block;max-width:100%}
+header{position:sticky;top:0;z-index:9;background:rgba(246,241,233,.94);backdrop-filter:blur(6px);border-bottom:1px solid var(--line);display:flex;align-items:center;justify-content:space-between;gap:10px;padding:10px 5vw;flex-wrap:wrap}
+.logo{display:flex;align-items:center;gap:12px;color:var(--ink);text-decoration:none;font-weight:900;font-size:1.3rem;line-height:1.3}
+.logo small{display:block;font-size:.6rem;font-weight:400;letter-spacing:.12em}
+.seal{background:var(--red);color:#fff;border-radius:8px;width:40px;height:46px;display:grid;place-items:center;text-align:center;font-size:.9rem;line-height:1.1}
+nav{display:flex;gap:18px;flex-wrap:wrap}
+nav a{color:var(--ink);text-decoration:none;font-size:.95rem;padding-bottom:3px;border-bottom:2px solid transparent}
+nav a.on{color:var(--red);border-color:var(--red)}
+.wrap{max-width:1000px;margin:0 auto;padding:48px 5vw}
+.hero{position:relative;overflow:hidden;background:linear-gradient(120deg,#efe6d6,#f8f3ea);padding:70px 5vw;min-height:260px;display:flex;align-items:center}
+.hero.big{min-height:460px}
+.hero .bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.9}
+.hero .in{position:relative;max-width:1000px;margin:0 auto;width:100%}
+.hero.dark{background:#1b1b1b;color:#fff}
+.hero.dark .about-img{position:absolute;right:0;bottom:0;height:100%;width:45%;object-fit:cover;object-position:top}
+.hero.dark .in{max-width:520px;margin-left:5vw}
+.eyebrow{letter-spacing:.2em;font-size:.85rem;color:var(--red)}
+.dark .eyebrow{color:#ddd}
+h1{font-size:clamp(2rem,6vw,3.4rem);font-weight:900;line-height:1.35;margin:8px 0}
+h2{font-size:1.7rem;font-weight:900;margin-bottom:18px}
+h2.c{text-align:center}
+h2.c::before,h2.c::after{content:"";display:inline-block;width:60px;border-top:1px solid var(--red);vertical-align:middle;margin:0 14px}
+.sub{font-size:1.1rem}
+.btn{display:inline-block;background:var(--red);color:#fff;text-decoration:none;padding:10px 34px;border-radius:4px;font-size:1.1rem;border:0;cursor:pointer;font-family:inherit}
+.btn.o{background:transparent;color:var(--red);border:1px solid var(--red)}
+.center{text-align:center;margin-top:30px}
+.grid{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(240px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:8px;overflow:hidden}
+.card img,.card .ph{width:100%;aspect-ratio:4/3;object-fit:cover}
+.ph{background:linear-gradient(135deg,#e8dcc8,#f3ece0)}
+.cb{padding:14px 18px 18px}
+.cb h3{font-size:1.3rem}
+.price{color:var(--red);font-size:1.8rem;font-weight:900;border-left:3px solid var(--red);padding-left:12px;margin:6px 0}
+.cb p{font-size:.95rem;color:#555}
+.split{display:grid;gap:30px;grid-template-columns:1fr 1fr;align-items:center;margin-bottom:40px}
+.split img,.split .ph{border-radius:8px;width:100%;aspect-ratio:4/3;object-fit:cover}
+.split p{white-space:normal}
+@media(max-width:700px){.split{grid-template-columns:1fr}.hero.dark .about-img{opacity:.35;width:100%}}
+.tt{display:grid;gap:30px;grid-template-columns:minmax(260px,1fr) 1fr;align-items:center;margin-bottom:40px}
+@media(max-width:700px){.tt{grid-template-columns:1fr}}
+.cal{background:var(--card);border:1px solid var(--line);border-radius:8px;padding:16px}
+.cal h4{text-align:center;margin-bottom:8px}
+.cal .g{display:grid;grid-template-columns:repeat(7,1fr);text-align:center;gap:4px 0}
+.cal i{display:block}
+.cal .hl{background:#ecd3c8;color:var(--red);font-weight:700;border-radius:14px}
+.slot{display:flex;align-items:center;gap:18px;padding:16px 0;border-bottom:1px solid var(--line)}
+.tag{background:#e9dfcd;padding:2px 20px;border-radius:20px;font-size:1.3rem;font-weight:900}
+.slot b{color:var(--red);font-size:1.6rem}
+form{background:var(--card);border:1px solid var(--line);padding:30px;max-width:720px;margin:0 auto;border-radius:8px}
+.f{display:grid;grid-template-columns:110px 1fr;gap:10px 14px;margin-bottom:18px;align-items:start}
+@media(max-width:600px){.f{grid-template-columns:1fr}}
+.f>label{font-weight:700}
+input[type=text],input[type=tel],textarea{width:100%;padding:10px;border:1px solid #bba;border-radius:6px;font:inherit;background:#fff}
+textarea{min-height:90px}
+.opts label{display:block;margin-bottom:4px}
+.opts input{margin-right:8px;accent-color:var(--red)}
+.hp{position:absolute;left:-9999px}
+.msg{text-align:center;margin:12px 0;color:var(--red)}
+footer{text-align:center;padding:30px 5vw;border-top:1px solid var(--line);font-size:.9rem;color:#555}
+</style>
+</head>
+<body>
+<header>
+  <a class="logo" href="#/"><span class="seal">予<br>墨</span><span id="brand"></span></a>
+  <nav id="nav"></nav>
+</header>
+<main id="app"><div class="wrap">載入中…</div></main>
+<footer id="foot"></footer>
+
+<script>
+const API = 'https://script.google.com/macros/s/AKfycbx4I-DF2v3ZW6AfCihOeF-xmaTOGD6aH6SmGA6CCO11WBSfehUTdWxdAUQ9NASEoBoN/exec';   // ← 只需要改這一行
+
+const $ = s => document.querySelector(s);
+const esc = s => String(s ?? '').replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const br = s => esc(s).replace(/\n/g, '<br>');
+let D = null;
+const S = k => (D.settings && D.settings[k]) || '';
+const pic = (u, c = '') => u ? `<img class="${c}" src="${esc(u)}" alt="" loading="lazy">` : `<div class="ph ${c}"></div>`;
+const cta = (t = '課程報名') => `<a class="btn" href="#/enrol">${t} →</a>`;
+const wa = (txt = '') => `https://wa.me/${encodeURIComponent(S('whatsapp'))}${txt ? '?text=' + encodeURIComponent(txt) : ''}`;
+const hero = (no, en, t, sub) => `<section class="hero"><div class="in"><p class="eyebrow">${no} / ${en}</p><h1>${esc(t)}</h1>${sub ? `<p class="sub">${esc(sub)}</p>` : ''}</div></section>`;
+const courseCard = c => `<article class="card">${pic(c.image)}<div class="cb"><h3>${esc(c.name)}</h3>${c.price ? `<div class="price">${esc(c.price)}</div>` : ''}<p>${esc(c.note)}</p></div></article>`;
+const productCard = p => `<article class="card">${pic(p.image)}<div class="cb"><h3>${esc(p.name)}</h3>${p.price ? `<div class="price">${esc(p.price)}</div>` : ''}<p>${br(p.description)}</p><p style="margin-top:8px"><a href="${wa('你好，我想查詢：' + p.name)}" target="_blank" rel="noopener" style="color:var(--red)">WhatsApp 查詢 →</a></p></div></article>`;
+
+function calendar() {
+  const s = new Date(S('term_start') + 'T00:00:00'), e = new Date(S('term_end') + 'T00:00:00');
+  if (isNaN(s)) return '';
+  const y = s.getFullYear(), m = s.getMonth(), first = new Date(y, m, 1).getDay(), n = new Date(y, m + 1, 0).getDate();
+  let h = `<div class="cal"><h4>${y}年${m + 1}月</h4><div class="g">` + [...'日一二三四五六'].map(d => `<b>${d}</b>`).join('') + '<i></i>'.repeat(first);
+  for (let d = 1; d <= n; d++) { const t = new Date(y, m, d); h += `<span class="${t >= s && t <= e ? 'hl' : ''}">${d}</span>`; }
+  return h + '</div></div>';
+}
+
+const pages = {
+  '': () => `
+    <section class="hero big">${S('hero_image') ? pic(S('hero_image'), 'bg') : ''}<div class="in">
+      <h1>${esc(S('hero_line1'))}<br>${esc(S('hero_line2'))}</h1><p class="sub">${esc(S('hero_sub'))}</p><br>
+      <a class="btn" href="#/courses">探索書法課程 →</a></div></section>
+    <div class="wrap"><h2 class="c">${esc(S('featured_title'))}</h2><div class="grid">${D.courses.map(courseCard).join('')}</div>
+    <div class="center" style="margin-top:60px"><h2>${esc(S('cta_title'))}</h2>${cta()}</div></div>`,
+
+  about: () => `
+    <section class="hero dark big">${pic(S('about_photo'), 'about-img')}<div class="in">
+      <p class="eyebrow">04 / OUR TEACHER</p><h1>${esc(S('about_title'))}</h1>
+      <p style="font-size:1.5rem;margin-top:18px">${esc(S('about_slogan'))}</p><p>${esc(S('about_sub'))}</p></div></section>
+    <div class="wrap">
+      <div class="split">${pic(S('exp_image'))}<div><h2>${esc(S('exp_title'))}</h2><p>${br(S('exp_text'))}</p></div></div>
+      <div class="split"><div><h2>${esc(S('kids_title'))}</h2><p>${br(S('kids_text'))}</p></div>${pic(S('kids_image'))}</div>
+      <div class="center">${cta()}</div></div>`,
+
+  courses: () => `
+    ${hero('01', 'OUR COURSES', S('courses_title'))}
+    <div class="wrap"><div class="grid">${D.courses.map(courseCard).join('')}</div>
+    ${D.products.length ? `<h2 class="c" style="margin-top:50px">${esc(S('shop_title'))}</h2><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(150px,1fr))">${D.products.map(p => `<div class="card">${pic(p.image)}<div class="cb" style="text-align:center">${esc(p.name)}</div></div>`).join('')}</div>` : ''}
+    <div class="center">${cta()}</div></div>`,
+
+  timetable: () => `
+    ${hero('02', 'TIMETABLE', '課程時間', S('term_text'))}
+    <div class="wrap"><div class="tt">${calendar()}<div>${D.timetable.map(t => `<div class="slot"><span class="tag">${esc(t.label)}</span><b>${esc(t.start)} – ${esc(t.end)}</b></div>`).join('')}</div></div>
+    <div class="grid">${D.courses.map(c => `<div class="card"><div class="cb"><h3>${esc(c.name)}</h3><p>${esc(c.price)}　${esc(c.note)}</p></div></div>`).join('')}</div>
+    <div class="center">${cta('立即報名')}</div></div>`,
+
+  shop: () => `
+    <section class="hero big">${S('shop_image') ? pic(S('shop_image'), 'bg') : ''}<div class="in"><p class="eyebrow">03 / THE FOUR TREASURES</p><h1>${esc(S('shop_title'))}</h1></div></section>
+    <div class="wrap"><div class="grid" style="grid-template-columns:repeat(auto-fit,minmax(200px,1fr))">${D.products.map(productCard).join('')}</div>
+    <p class="center">${esc(S('shop_tagline'))}</p>
+    <div class="center"><a class="btn" target="_blank" rel="noopener" href="${wa('你好，我想查詢文房四寶')}">WhatsApp 查詢 →</a> <a class="btn o" href="#/enrol">課程報名 →</a></div></div>`,
+
+  enrol: () => `
+    ${hero('05', 'ENROLMENT', S('cta_title'))}
+    <div class="wrap"><form id="form" onsubmit="sendForm(event)">
+      <h2 class="c">課程報名</h2>
+      <input class="hp" type="text" name="website" tabindex="-1" autocomplete="off">
+      <div class="f"><label>姓名 *</label><input type="text" name="name" required maxlength="100"></div>
+      <div class="f"><label>聯絡電話 *</label><input type="tel" name="phone" required maxlength="30"></div>
+      <div class="f"><label>選擇課程 *</label><div class="opts">${D.courses.map(c => `<label><input type="checkbox" name="course" value="${esc(c.name)}">${esc(c.name)}</label>`).join('')}</div></div>
+      <div class="f"><label>偏好時段 *</label><div class="opts">${D.timetable.map(t => `<label><input type="checkbox" name="slot" value="${esc(t.label)}（${esc(t.start)} – ${esc(t.end)}）">${esc(t.label)}（${esc(t.start)} – ${esc(t.end)}）</label>`).join('')}</div></div>
+      <div class="f"><label>留言</label><textarea name="message" maxlength="500"></textarea></div>
+      <p class="msg" id="msg"></p>
+      <div class="center" style="margin-top:0"><button class="btn" id="sbtn" type="submit">提交報名 →</button></div>
+      <div class="center"><a class="btn o" target="_blank" rel="noopener" href="${wa('你好，我想報名書法課程')}">WhatsApp 聯絡 →</a></div>
+    </form></div>`
+};
+const NAV = [['', '首頁'], ['about', '關於我們'], ['courses', '課程介紹'], ['timetable', '課程時間'], ['shop', '文房四寶'], ['enrol', '課程報名']];
+
+async function sendForm(ev) {
+  ev.preventDefault();
+  const f = ev.target, fd = new FormData(f), msg = $('#msg'), btn = $('#sbtn');
+  if (fd.get('website')) return;
+  const courses = fd.getAll('course'), slots = fd.getAll('slot');
+  if (!courses.length || !slots.length) { msg.textContent = '請至少選擇一個課程及一個時段'; return; }
+  btn.disabled = true; msg.textContent = '提交中…';
+  try {
+    const r = await fetch(API, { method: 'POST', headers: { 'Content-Type': 'text/plain' },
+      body: JSON.stringify({ name: fd.get('name'), phone: fd.get('phone'), courses, slots, message: fd.get('message') }) });
+    if (!(await r.json()).ok) throw 0;
+    f.innerHTML = '<h2 class="c">報名成功</h2><p class="center">多謝報名！老師會盡快與你聯絡。</p>';
+  } catch { msg.textContent = '提交失敗，請稍後再試或直接用 WhatsApp 聯絡。'; btn.disabled = false; }
+}
+
+function route() {
+  if (!D) return;
+  const p = location.hash.replace(/^#\/?/, '');
+  const key = p in pages ? p : '';
+  $('#brand').innerHTML = `${esc(S('studio_name'))}<small>${esc(S('studio_name_en'))}</small>`;
+  $('#nav').innerHTML = NAV.map(([k, t]) => `<a href="#/${k}" class="${k === key ? 'on' : ''}">${t}</a>`).join('');
+  $('#app').innerHTML = pages[key]();
+  $('#foot').innerHTML = `© ${new Date().getFullYear()} ${esc(S('studio_name'))}<br>${esc(S('location'))}`;
+  document.title = S('studio_name');
+  scrollTo(0, 0);
+}
+window.addEventListener('hashchange', route);
+
+let cached = null;
+try { cached = localStorage.getItem('yumo'); D = JSON.parse(cached); route(); } catch {}
+fetch(API).then(r => r.json()).then(d => {
+  const s = JSON.stringify(d);
+  if (s !== cached) { D = d; try { localStorage.setItem('yumo', s); } catch {} route(); }
+}).catch(() => { if (!D) $('#app').innerHTML = '<div class="wrap">載入失敗，請稍後再試。</div>'; });
+</script>
+</body>
+</html>
